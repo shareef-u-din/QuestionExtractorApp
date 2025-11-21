@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "QuestionExtractorApp": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
